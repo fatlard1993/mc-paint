@@ -6,6 +6,7 @@ import justfatlard.pandorical.api.PandoricalApi;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents;
+import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.fabricmc.fabric.api.event.player.AttackEntityCallback;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
@@ -148,6 +149,12 @@ public class Main implements ModInitializer {
 		ServerPlayConnectionEvents.DISCONNECT.register((handler, server) -> {
 			PaintScreen.forget(handler.getPlayer().getUUID());
 			SizeScreen.forget(handler.getPlayer().getUUID());
+		});
+		// Singleplayer opens the next world in the same JVM: nothing here may outlive this one's server.
+		ServerLifecycleEvents.SERVER_STOPPED.register(server -> {
+			FRAMES.clear();
+			PaintScreen.forgetAll();
+			SizeScreen.forgetAll();
 		});
 
 		if (net.fabricmc.loader.api.FabricLoader.getInstance().isModLoaded("block-tip")) {

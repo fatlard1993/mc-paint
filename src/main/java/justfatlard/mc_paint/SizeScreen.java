@@ -57,6 +57,10 @@ public final class SizeScreen {
 		pending.remove(player);
 	}
 
+	public static void forgetAll() {
+		pending.clear();
+	}
+
 	public static void open(ServerPlayer player, ServerLevel level, BlockPos foot, InteractionHand hand) {
 		ScreenBuilder screen = new ScreenBuilder(TYPE).size(WIDTH, HEIGHT).title("Canvas");
 		screen.panel("frame", 0, 0, WIDTH, HEIGHT, Map.of());

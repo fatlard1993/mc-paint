@@ -147,6 +147,10 @@ public final class PaintScreen {
 		sessions.remove(player);
 	}
 
+	public static void forgetAll() {
+		sessions.clear();
+	}
+
 	// --- Opening ---
 
 	public static void open(ServerPlayer player, ServerLevel level, BlockPos foot, EaselBlockEntity easel) {
