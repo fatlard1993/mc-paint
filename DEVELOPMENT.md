@@ -14,6 +14,7 @@ For what the mod is and how it plays, see [README.md](README.md).
 | `Paintings.java` | Signed paintings on walls: drawing them onto maps, hanging, fitting, taking down |
 | `Artworks.java` | Unfinished and signed paintings as items |
 | `PaintingItem.java` | The signed painting item, hung on the wall it is used against |
+| `Awards.java` | The advancement for hanging a painting at the largest size, 4 × 4 |
 | `CopyCounts.java` | Saved data on the overworld counting the copies of each painting, keyed by its first map, so every copy is numbered |
 | `integration/PaintingTips.java` | Block Tip naming a hung painting by its title and painter; only loaded when block-tip is |
 | `Paint.java` | Colours, which are map colours: dyes, mixing, and reading canvases saved before |
