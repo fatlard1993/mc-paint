@@ -4,6 +4,9 @@
 		"Sign what you made and it comes off the easel as a painting you can hang on any wall."
 	],
 	"versions": {
+		"1.0.8": [
+			"Hung paintings and open easels are forgotten when the server stops, so the next world opened does not check the last one's."
+		],
 		"1.0.7": [
 			"Describes itself in one short line of what it adds."
 		],
