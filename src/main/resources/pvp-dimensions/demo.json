@@ -1,5 +1,6 @@
 {
   "demo": {
+    "guide": { "name": "Painter", "disguise": "minecraft:villager" },
     "name": "MC Paint",
     "icon": "mc-paint:easel",
     "about": [
