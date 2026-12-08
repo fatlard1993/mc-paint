@@ -3,7 +3,6 @@
   "item.mc-paint.canvas": "Canvas",
   "item.mc-paint.unfinished_painting": "Unfinished Painting",
   "item.mc-paint.painting": "Painting",
-  "itemGroup.mc-paint.mc-paint": "MC Paint",
   "mc-paint.painting.named": "\"%s\" by %s",
   "mc-paint.palette.added": "%s on the palette: %s of %s dyes",
   "mc-paint.palette.empty": "No paint on the palette yet: right-click the easel with dye.",
