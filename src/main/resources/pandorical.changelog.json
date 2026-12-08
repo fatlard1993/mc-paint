@@ -4,6 +4,9 @@
 		"Sign what you made and it comes off the easel as a painting you can hang on any wall."
 	],
 	"versions": {
+		"1.0.11": [
+			"The easel and canvas are in the Functional Blocks tab after the glow item frame, just before the painting, in place of a tab of their own."
+		],
 		"1.0.10": [
 			"The demo's guide is Painter as a villager, where npcd is installed."
 		],
