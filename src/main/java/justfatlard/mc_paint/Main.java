@@ -4,7 +4,7 @@ import justfatlard.pandorical.api.BlockRegistration;
 import justfatlard.pandorical.api.ItemRegistration;
 import justfatlard.pandorical.api.PandoricalApi;
 import net.fabricmc.api.ModInitializer;
-import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerEntityEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
@@ -13,16 +13,15 @@ import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.decoration.ItemFrame;
-import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.DoubleHighBlockItem;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.entity.BlockEntityType;
@@ -105,15 +104,9 @@ public class Main implements ModInitializer {
 		Registry.register(BuiltInRegistries.ITEM, UNFINISHED_PAINTING_ID, UNFINISHED_PAINTING);
 		Registry.register(BuiltInRegistries.ITEM, PAINTING_ID, PAINTING);
 
-		Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, ResourceKey.create(Registries.CREATIVE_MODE_TAB, EASEL_ID),
-			FabricCreativeModeTab.builder()
-				.title(Component.translatable("itemGroup.mc-paint.mc-paint"))
-				.icon(() -> new ItemStack(EASEL_ITEM))
-				.displayItems((context, entries) -> {
-					entries.accept(new ItemStack(EASEL_ITEM));
-					entries.accept(new ItemStack(CANVAS));
-				})
-				.build());
+		// After the item frames and just before vanilla's painting: the easel holds a picture as a frame does
+		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS)
+			.register(output -> output.insertAfter(Items.GLOW_ITEM_FRAME, EASEL_ITEM, CANVAS));
 
 		PaintScreen.register();
 		SizeScreen.register();
