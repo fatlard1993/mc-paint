@@ -36,7 +36,7 @@ public final class Paint {
 	}
 
 	public static int color(DyeColor dye) {
-		return color(dye.getMapColor());
+		return color(MapColor.DYE_TO_DEFAULT_COLOR.pick(dye));
 	}
 
 	/** The dye a colour is, or null for a mixed one. */

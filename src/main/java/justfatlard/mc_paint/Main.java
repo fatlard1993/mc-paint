@@ -23,7 +23,6 @@ import net.minecraft.world.item.DoubleHighBlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
@@ -36,6 +35,7 @@ import java.util.Collections;
 import java.util.IdentityHashMap;
 import java.util.Set;
 
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 public class Main implements ModInitializer {
 	public static final String MOD_ID = "mc-paint";
 	private static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
@@ -51,7 +51,7 @@ public class Main implements ModInitializer {
 	public static final EaselBlock EASEL = new EaselBlock(BlockBehaviour.Properties.of()
 		.mapColor(MapColor.WOOD)
 		.strength(EASEL_STRENGTH)
-		.sound(SoundType.WOOD)
+		.sound(BlockSoundSets.WOOD)
 		.noOcclusion()
 		.ignitedByLava()
 		.pushReaction(PushReaction.POPPED)
