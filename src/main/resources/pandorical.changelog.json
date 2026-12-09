@@ -4,6 +4,9 @@
 		"Sign what you made and it comes off the easel as a painting you can hang on any wall."
 	],
 	"versions": {
+		"1.0.12": [
+			"Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."
+		],
 		"1.0.11": [
 			"The easel and canvas are in the Functional Blocks tab after the glow item frame, just before the painting, in place of a tab of their own."
 		],
