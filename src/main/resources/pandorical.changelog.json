@@ -12,14 +12,14 @@
 			"The easel and canvas are in the Functional Blocks tab after the glow item frame, just before the painting, in place of a tab of their own."
 		],
 		"1.0.10": [
-			"The demo's guide is Painter as a villager, where npcd is installed."
+			"Painter, a villager, meets you in its demo."
 		],
 		"1.0.8": [
 			"Hung paintings and open easels are forgotten when the server stops, so the next world opened does not check the last one's."
 		],
 		"1.0.6": [
 			"An easel is settled after its board has loaded, not while it loads.",
-			"A demo to play in PvP Dimensions' onboarding."
+			"A short demo to play, from Play demo on its page in the mod menu."
 		],
 		"1.0.2": [
 			"An advancement for painting, signing and hanging a full four by four canvas.",
