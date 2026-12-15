@@ -1,8 +1,9 @@
 {
 	"overview": [
-		"Easels, canvases and dye: paint pixel art by hand, cell by cell, with a vanilla client.",
+		"Easels, canvases and dye: paint pixel art by hand, cell by cell, mixing your own colours.",
 		"Sign what you made and it comes off the easel as a painting you can hang on any wall."
 	],
+	"group": "Building",
 	"versions": {
 		"1.0.12": [
 			"Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."

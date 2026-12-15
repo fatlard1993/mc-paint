@@ -1,6 +1,6 @@
 # MC Paint
 
-A server-side Fabric mod for painting by hand: set up an easel, put dye on its palette, stretch a canvas across it, and paint. Sign what you made and it comes off the easel as a painting you can hang on any wall.
+Paint by hand: set up an easel, put dye on its palette, stretch a canvas across it, and paint. Sign what you made and it comes off the easel as a painting you can hang on any wall.
 
 ## Screenshots
 
@@ -41,16 +41,18 @@ Right-click an easel holding a blank canvas with a signed painting to copy it. T
 - **Easel**: a stick over a wooden slab between two sticks, with two sticks for legs.
 - **Canvas**: five paper in a plus, with a stick in each corner.
 
-## Pandorical
+## For server owners
+
+### Pandorical
 
 MC Paint runs server-side, and Pandorical is required: the server will not load this mod without it. Pandorical syncs the easel and items to connecting clients, and draws the canvas size and painting screens.
 
-Clients need Pandorical to put a canvas on an easel, to paint, and to see a canvas standing on an easel, which Pandorical draws. Paintings on walls are maps in invisible item frames, which every client already knows how to draw.
+Clients need Pandorical to put a canvas on an easel, to paint, and to see a canvas standing on an easel, which Pandorical draws; a player without it who tries is told so. Paintings on walls are maps in invisible item frames, which every client already knows how to draw.
 
-## Development
+### Development
 
 Installing is in [DEVELOPMENT.md](DEVELOPMENT.md).
 
-## License
+### License
 
 MIT, see [LICENSE](LICENSE).
