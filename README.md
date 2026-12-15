@@ -49,6 +49,10 @@ MC Paint runs server-side, and Pandorical is required: the server will not load 
 
 Clients need Pandorical to put a canvas on an easel, to paint, and to see a canvas standing on an easel, which Pandorical draws; a player without it who tries is told so. Paintings on walls are maps in invisible item frames, which every client already knows how to draw.
 
+### Mods that do the same job
+
+Joy of Painting paints on canvases too. Each is listed as a conflict in this mod's manifest, so the loader says so at startup.
+
 ### Development
 
 Installing is in [DEVELOPMENT.md](DEVELOPMENT.md).
