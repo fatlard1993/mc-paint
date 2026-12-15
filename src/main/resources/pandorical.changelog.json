@@ -5,6 +5,9 @@
 	],
 	"group": "Building",
 	"versions": {
+		"1.0.13": [
+			"Names the mods that do the same job as conflicts, so the loader says so at startup, and the readme says why."
+		],
 		"1.0.12": [
 			"Runs on Minecraft 26.4."
 		],
