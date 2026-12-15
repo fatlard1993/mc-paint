@@ -6,7 +6,7 @@
 	"group": "Building",
 	"versions": {
 		"1.0.12": [
-			"Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."
+			"Runs on Minecraft 26.4."
 		],
 		"1.0.11": [
 			"The easel and canvas are in the Functional Blocks tab after the glow item frame, just before the painting, in place of a tab of their own."
@@ -14,21 +14,12 @@
 		"1.0.10": [
 			"The demo's guide is Painter as a villager, where npcd is installed."
 		],
-		"1.0.9": [
-			"Builds against Fabric API 0.168.0 and Loader 0.20.1, the suite's pin."
-		],
 		"1.0.8": [
 			"Hung paintings and open easels are forgotten when the server stops, so the next world opened does not check the last one's."
-		],
-		"1.0.7": [
-			"Describes itself in one short line of what it adds."
 		],
 		"1.0.6": [
 			"An easel is settled after its board has loaded, not while it loads.",
 			"A demo to play in PvP Dimensions' onboarding."
-		],
-		"1.0.5": [
-			"Drop changelog notes for changes nothing in the game shows."
 		],
 		"1.0.2": [
 			"An advancement for painting, signing and hanging a full four by four canvas.",
