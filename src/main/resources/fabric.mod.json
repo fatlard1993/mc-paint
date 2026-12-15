@@ -8,7 +8,8 @@
 		"justfatlard"
 	],
 	"contact": {
-		"sources": "https://github.com/fatlard1993/mc-paint"
+		"sources": "https://github.com/fatlard1993/mc-paint",
+		"issues": "https://github.com/fatlard1993/mc-paint/issues"
 	},
 	"license": "MIT",
 	"icon": "assets/mc-paint/icon.png",
