@@ -1,6 +1,6 @@
 # MC Paint
 
-<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/mc-paint"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Listed on ender index" height="20"></a>
+<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/mc-paint"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Get it on ender index"></a>
 
 Paint by hand: set up an easel, put dye on its palette, stretch a canvas across it, and paint. Sign what you made and it comes off the easel as a painting you can hang on any wall.
 
