@@ -4,10 +4,7 @@
 
 Paint by hand: set up an easel, put dye on its palette, stretch a canvas across it, and paint. Sign what you made and it comes off the easel as a painting you can hang on any wall.
 
-## Screenshots
-
 ![A canvas standing painted on its easel: sky, sun, hills and water](easel.png)
-![The painting screen: the canvas in the middle, the palette and its paint bars, brushes one to four wide, and Sign](painting-screen.png)
 
 ## Painting
 
@@ -16,11 +13,13 @@ Paint by hand: set up an easel, put dye on its palette, stretch a canvas across 
 3. **Put a canvas on it**: right-click with a canvas and choose a size, wide by tall: 1 × 1, 2 × 1, 1 × 2, 2 × 2, 3 × 3, 4 × 2, 4 × 3 or 4 × 4 blocks. Every block of canvas is 16 × 16 cells, the resolution of the game's own textures.
 4. **Paint**: right-click the easel with an empty hand. Pick a colour from the palette, pick a brush from 1 to 4 cells wide, and drag across the canvas. Right-click the canvas to pick up the colour under the pointer. One player paints at an easel at a time.
 
+![The painting screen: the canvas in the middle, the palette and its paint bars, brushes one to four wide, and Sign](painting-screen.png)
+
 The palette shows only the colours on it, up to 19. The **+** after them mixes two into a new one: choose a colour for each of two wells and how much of each to use, in quarter-dyes, and it shows the colour they make and how full of it the palette will be. What it shows is exactly what you get, on the canvas and on the wall: paintings are drawn on maps, so a mix lands on the nearest of the few hundred colours a map can show, and some neighbouring mixes make the same shade. Mixing uses up both paints.
 
-The canvas stands on the easel's tray, leaning back against the mast: a one-block canvas at a little under a block across, larger ones bigger until they overhang the easel the way a large canvas does.
-
 Each colour has a bar under it that drains as you paint, like a tool's durability. It is measured against the three dyes the palette holds, so a single dye fills a third of it and the empty rest is room for more. A colour painted down to nothing leaves the palette until more of that dye goes on. Painting over a cell that is already that colour costs nothing.
+
+The canvas stands on the easel's tray, leaning back against the mast: a one-block canvas at a little under a block across, larger ones bigger until they overhang the easel the way a large canvas does.
 
 **Leave** closes the easel with the canvas still on it, to come back to. **Sign** asks for a title, up to 32 characters, then pops the canvas off the easel as a painting named for it: `"Sunset" by Steve`. A canvas with nothing painted on it cannot be signed.
 
@@ -36,7 +35,7 @@ Every whole dye still unused on the palette comes back. A dye that has been pain
 
 ## Copies
 
-Right-click an easel holding a blank canvas with a signed painting to copy it. The canvas is used up, whatever size it was stretched to, and a copy comes off the easel at the painting's size: the same title and painter, marked with which copy it is: every copy of a painting, copies of copies included, is numbered in the order they were made. You keep the painting you copied.
+Right-click an easel holding a blank canvas with a signed painting to copy it. The canvas is used up, whatever size it was stretched to, and a copy comes off the easel at the painting's size: the same title and painter, marked with which copy it is. Every copy of a painting, copies of copies included, is numbered in the order they were made. You keep the painting you copied.
 
 ## Recipes
 
@@ -47,13 +46,13 @@ Right-click an easel holding a blank canvas with a signed painting to copy it. T
 
 ### Pandorical
 
-MC Paint runs server-side, and Pandorical is required: the server will not load this mod without it. Pandorical syncs the easel and items to connecting clients, and draws the canvas size and painting screens.
+MC Paint runs server-side, with [Fabric API](https://modrinth.com/mod/fabric-api), and [Pandorical](https://github.com/fatlard1993/pandorical) is required: the server will not load this mod without it. Pandorical syncs the easel and items to connecting clients, and draws the canvas size and painting screens.
 
 Clients need Pandorical to put a canvas on an easel, to paint, and to see a canvas standing on an easel, which Pandorical draws; a player without it who tries is told so. Paintings on walls are maps in invisible item frames, which every client already knows how to draw.
 
 ### Mods that do the same job
 
-Joy of Painting paints on canvases too. Each is listed as a conflict in this mod's manifest, so the loader says so at startup.
+Joy of Painting paints on canvases too. It is listed as a conflict in this mod's manifest, so the loader says so at startup.
 
 ### Development
 
