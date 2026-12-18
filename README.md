@@ -4,7 +4,7 @@
 
 Paint by hand: set up an easel, put dye on its palette, stretch a canvas across it, and paint. Sign what you made and it comes off the easel as a painting you can hang on any wall.
 
-![A canvas standing painted on its easel: sky, sun, hills and water](easel.png)
+![A canvas standing painted on its easel: sky, sun, hills and water](screenshots/easel.jpg)
 
 ## Painting
 
@@ -13,7 +13,7 @@ Paint by hand: set up an easel, put dye on its palette, stretch a canvas across 
 3. **Put a canvas on it**: right-click with a canvas and choose a size, wide by tall: 1 × 1, 2 × 1, 1 × 2, 2 × 2, 3 × 3, 4 × 2, 4 × 3 or 4 × 4 blocks. Every block of canvas is 16 × 16 cells, the resolution of the game's own textures.
 4. **Paint**: right-click the easel with an empty hand. Pick a colour from the palette, pick a brush from 1 to 4 cells wide, and drag across the canvas. Right-click the canvas to pick up the colour under the pointer. One player paints at an easel at a time.
 
-![The painting screen: the canvas in the middle, the palette and its paint bars, brushes one to four wide, and Sign](painting-screen.png)
+![The painting screen: the canvas on the left, and beside it the palette with its paint bars, brushes one to four wide, and Leave and Sign](screenshots/painting-screen.jpg)
 
 The palette shows only the colours on it, up to 19. The **+** after them mixes two into a new one: choose a colour for each of two wells and how much of each to use, in quarter-dyes, and it shows the colour they make and how full of it the palette will be. What it shows is exactly what you get, on the canvas and on the wall: paintings are drawn on maps, so a mix lands on the nearest of the few hundred colours a map can show, and some neighbouring mixes make the same shade. Mixing uses up both paints.
 
