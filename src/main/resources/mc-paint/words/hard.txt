@@ -1,0 +1,44 @@
+allay
+amethyst
+armadillo
+bamboo
+banner
+blaze rod
+breeze
+brewing stand
+composter
+conduit
+crossbow
+daylight sensor
+dripstone
+end crystal
+ender dragon
+ender pearl
+frog
+glow squid
+grindstone
+hoglin
+lily pad
+lodestone
+loom
+mangrove
+mooshroom
+note block
+observer
+phantom
+piglin
+pillager
+ravager
+redstone torch
+respawn anchor
+scaffolding
+sculk sensor
+shulker
+sniffer
+spyglass
+stonecutter
+strider
+tadpole
+totem of undying
+warden
+wither

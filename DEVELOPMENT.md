@@ -20,6 +20,8 @@ For what the mod is and how it plays, see [README.md](README.md).
 | `Paint.java` | Colours, which are map colours: dyes, mixing, and reading canvases saved before |
 | `CanvasSize.java` | The sizes a canvas can be |
 | `mixin/ItemFrameAccessor.java` | Setting an item frame fixed, which vanilla only does from saved data |
+| `game/DrawAndGuess.java` | Draw and guess, a game of PvP Dimensions declared as its `pvp-dimensions-game` entrypoint and so loaded only beside it: the stage, turns, guesses taken from chat, scoring, and its state saved in the arena's data |
+| `game/Words.java` | The word lists, `mc-paint/words/<difficulty>.txt` in the jar, and how a guess is judged: right, close or neither |
 | `generate_textures.py` | Draws the item sprites and the mod icon |
 
 ## How a painting is shown
@@ -44,6 +46,16 @@ Canvases and palettes saved before this held palette indices (0 bare canvas, a d
 ## The painting screen
 
 The canvas is Pandorical's `pixel_canvas` component. The client paints ahead of the server and reports each stroke; `PaintScreen` applies the same stroke to the easel with `PixelCanvas.apply` and acknowledges it. Both ends run one rule over the same cells and the same supply of paint, so they agree without the cells being sent back. A stroke the server refuses gets the easel's cells sent back to replace the client's guess.
+
+## Draw and guess
+
+The game's preset is `pvp-dimensions/games/draw_and_guess.json`. The build compiles against PvP Dimensions' jar `compileOnly`, by the version its `gradle.properties` declares, so it needs that built first (`mc-build pvp-dimensions`); the mod does not depend on it at runtime.
+
+The `DrawAndGuessPlays` gametest plays it through on a stand-in arena in the test world: the client's player paints, opening the real painting screen at the stage's easel, and a fake player without Pandorical guesses. It checks the judging of guesses, that right and close guesses are kept from chat, scoring, the canvas put back after signing, the state read back from saved data, a turn running out of time, and the win.
+
+```
+xvfb-run -a -s "-screen 0 2048x1152x24" ./gradlew runClientGameTest -Ptest.level=full
+```
 
 ## Installation
 

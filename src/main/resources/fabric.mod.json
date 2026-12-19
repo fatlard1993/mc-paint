@@ -17,6 +17,9 @@
 	"entrypoints": {
 		"main": [
 			"justfatlard.mc_paint.Main"
+		],
+		"pvp-dimensions-game": [
+			"justfatlard.mc_paint.game.DrawAndGuess"
 		]
 	},
 	"mixins": [
@@ -33,7 +36,8 @@
 		"xercapaint": "*"
 	},
 	"suggests": {
-		"block-tip": "*"
+		"block-tip": "*",
+		"pvp-dimensions-justfatlard": "*"
 	},
 	"custom": {
 		"modmenu": {

@@ -3,14 +3,15 @@
 	"id": "mc-paint-gametest",
 	"version": "1.0.0",
 	"name": "MC Paint game tests",
-	"description": "The pictures for the readme and the mod page.",
+	"description": "Loads the mod, takes the pictures for the readme and the mod page, and plays a game of draw and guess.",
 	"license": "MIT",
 	"environment": "*",
 	"entrypoints": {
 		"fabric-client-gametest": [
 			"justfatlard.mc_paint.gametest.SmokeTest",
 			"justfatlard.mc_paint.gametest.Showcase",
-			"justfatlard.mc_paint.gametest.CreativeTabPlacing"
+			"justfatlard.mc_paint.gametest.CreativeTabPlacing",
+			"justfatlard.mc_paint.game.DrawAndGuessPlays"
 		]
 	},
 	"depends": {

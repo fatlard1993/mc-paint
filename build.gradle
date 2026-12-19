@@ -12,6 +12,44 @@ base {
 repositories {
 }
 
+// The gametest source set, made here before the dependencies name it.
+fabricApi {
+	configureTests {
+		createSourceSet = true
+		modId = "mc-paint-gametest"
+		enableGameTests = false
+		enableClientGameTests = true
+		eula = true
+	}
+}
+
+// A sibling mod's jar, by the version its own gradle.properties declares rather than one written
+// down here: a pinned name kept compiling green against the jar an old build left behind. Null when
+// that mod is not checked out beside this one and only the tests run it; one this mod compiles
+// against stops the build when it is missing or not built.
+//
+// Each is called with its gradle.properties path written out in full: the suite's release script
+// finds which siblings to clone and build by searching this file for those paths.
+def siblingJar = { String path, boolean compiledAgainst ->
+	def properties = file(path)
+	if (!properties.exists()) {
+		if (!compiledAgainst) return null
+		throw new GradleException("${path} is missing. Clone ${file(path).parentFile.name} beside this mod and build it first.")
+	}
+	def name = properties.parentFile.name
+	def props = new Properties()
+	properties.withInputStream { props.load(it) }
+	def jarName = props.getProperty("mod_id") ?: props.getProperty("archives_base_name")
+	def version = props.getProperty("mod_version")
+	def jar = file("../${name}/build/libs/${jarName}-${version}.jar")
+	if (!jar.exists()) {
+		if (!compiledAgainst) return null
+		throw new GradleException("${name} ${version} is not built. Run `mc-build ${name}`" +
+			" (or ./gradlew build in ../${name}) first.")
+	}
+	return jar
+}
+
 dependencies {
 	// Optional: block-tip integration, compile-only and never bundled, resolved by the version
 	// block-tip declares. The integration class imports its API outright and is only loaded
@@ -29,6 +67,12 @@ dependencies {
 		}
 		compileOnly files(blockTipJar)
 	}
+
+	// Draw and guess is a game of PvP Dimensions, compiled against its API and declared as its
+	// entrypoint, so it loads only where that mod is installed. On the tests' runtime to play it.
+	def pvpDimensions = siblingJar("../pvp-dimensions/gradle.properties", true)
+	compileOnly files(pvpDimensions)
+	gametestRuntimeOnly files(pvpDimensions)
 
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
@@ -101,17 +145,6 @@ tasks.matching { it.name == "runClientGameTest" }.configureEach {
 	systemProperty("pandorical.pictures", project.hasProperty("pictures"))
 	// Full size only for pictures: software rendering draws the small default window far faster.
 	if (project.hasProperty("pictures")) args("--width", "1920", "--height", "1080")
-}
-
-// run it under xvfb-run.
-fabricApi {
-	configureTests {
-		createSourceSet = true
-		modId = "mc-paint-gametest"
-		enableGameTests = false
-		enableClientGameTests = true
-		eula = true
-	}
 }
 
 // Pandorical's test kit, Pictures included.

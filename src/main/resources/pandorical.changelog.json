@@ -5,6 +5,9 @@
 	],
 	"group": "Building",
 	"versions": {
+		"1.1.0": [
+			"Draw and guess, with PvP Dimensions: take turns painting a secret word on an easel while everyone else guesses it in chat. Right and close guesses are kept from the others, and the most points wins."
+		],
 		"1.0.13": [
 			"Names the mods that do the same job as conflicts, so the loader says so at startup, and the readme says why."
 		],

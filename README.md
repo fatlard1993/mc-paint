@@ -20,16 +20,21 @@ Paint by hand: set up an easel, put dye on its palette, stretch a canvas across 
 - **Easel**: a stick over a wooden slab between two sticks, with two sticks for legs.
 - **Canvas**: five paper in a plus, with a stick in each corner.
 
+## Draw and guess
+
+With [PvP Dimensions](https://github.com/fatlard1993/pvp-dimensions) installed, the easel has a party game. Players take turns painting a secret word on an easel on a small stage while everyone else guesses it in chat. The first right guess scores for the guesser and the painter, and after everyone has painted, the most points wins. An admin makes a preset of it under **From other mods**.
+
 ## Learn more
 
 - [The palette, the canvas and signing](docs/the-palette.md): the painting screen, mixing colours, how paint drains, how a canvas stands on the easel, and Leave and Sign.
 - [Hanging, breaking an easel, and copies](docs/hanging-and-copies.md): hanging a painting and taking it down, what Block Tip calls it, what comes back from a broken easel, and numbered copies.
+- [Draw and guess](docs/draw-and-guess.md): a turn, how guesses are judged, scoring, and the game's settings.
 
 ## For server owners
 
 ### Pandorical
 
-MC Paint runs server-side, with [Fabric API](https://modrinth.com/mod/fabric-api), and [Pandorical](https://github.com/fatlard1993/pandorical) is required: the server will not load this mod without it. Pandorical syncs the easel and items to connecting clients, and draws the canvas size and painting screens.
+MC Paint runs server-side, with [Fabric API](https://modrinth.com/mod/fabric-api), and [Pandorical](https://github.com/fatlard1993/pandorical) is required: the server will not load this mod without it. Pandorical syncs the easel and items to connecting clients, and draws the canvas size and painting screens. [PvP Dimensions](https://github.com/fatlard1993/pvp-dimensions), where installed, plays Draw and guess.
 
 Clients need Pandorical to put a canvas on an easel, to paint, and to see a canvas standing on an easel, which Pandorical draws; a player without it who tries is told so. Paintings on walls are maps in invisible item frames, which every client already knows how to draw.
 

@@ -1,0 +1,22 @@
+{
+  "pvp_preset": 1,
+  "needs": [],
+  "preset": {
+    "name": "Draw and guess",
+    "icon": "mc-paint:easel",
+    "goal": "game",
+    "game": "mc-paint:draw_and_guess",
+    "pvp": false,
+    "game_mode": "adventure",
+    "mobs": "off",
+    "life": 30,
+    "size": 2,
+    "world": "overworld",
+    "shape": "flat",
+    "flat_features": false,
+    "structures": false,
+    "biome": "minecraft:cherry_grove",
+    "weather": "clear",
+    "spawn": "center"
+  }
+}

@@ -1,0 +1,48 @@
+anvil
+axolotl
+beacon
+beehive
+bell
+book
+bookshelf
+campfire
+cauldron
+cherry tree
+clock
+compass
+crafting table
+dolphin
+elytra
+enchanting table
+enderman
+fishing rod
+furnace
+ghast
+hopper
+igloo
+iron golem
+jukebox
+lantern
+lever
+lighthouse
+llama
+map
+minecart
+nether portal
+panda
+parrot
+piston
+rail
+rainbow
+saddle
+skeleton
+squid
+sugar cane
+trident
+turtle
+villager
+volcano
+waterfall
+wheat
+windmill
+zombie
