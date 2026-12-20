@@ -51,7 +51,7 @@ The canvas is Pandorical's `pixel_canvas` component. The client paints ahead of 
 
 The game's preset is `pvp-dimensions/games/draw_and_guess.json`. The build compiles against PvP Dimensions' jar `compileOnly`, by the version its `gradle.properties` declares, so it needs that built first (`mc-build pvp-dimensions`); the mod does not depend on it at runtime.
 
-The `DrawAndGuessPlays` gametest plays it through on a stand-in arena in the test world: the client's player paints, opening the real painting screen at the stage's easel, and a fake player without Pandorical guesses. It checks the judging of guesses, that right and close guesses are kept from chat, scoring, the canvas put back after signing, the state read back from saved data, a turn running out of time, and the win.
+The `DrawAndGuessPlays` gametest plays it through on a stand-in arena in the test world: the client's player paints, opening the real painting screen at the stage's easel, and a fake player without Pandorical guesses. It checks the judging of guesses, that right and close guesses are kept from chat, scoring, the canvas put back after signing, the state read back from saved data, a turn running out of time, and the win. With `-Ppictures` it also takes the draw and guess page's picture mid-turn, `screenshots/draw_and_guess`, cropped with `mc-shots --crop 0,330,1340,1000`: the word set to creeper and the canvas half painted cell by cell, mannequins standing in for the painter and four guessers, and their guesses put in the camera's chat, which is shown.
 
 ```
 xvfb-run -a -s "-screen 0 2048x1152x24" ./gradlew runClientGameTest -Ptest.level=full

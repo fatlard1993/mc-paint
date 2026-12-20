@@ -2,6 +2,8 @@
 
 With [PvP Dimensions](https://github.com/fatlard1993/pvp-dimensions) on the server, the easel has a party game: one player paints a secret word while everyone else guesses it in chat.
 
+![A turn half done: Ruby stands beside the easel, where a creeper's face is painted down to its mouth with the bottom of the canvas still bare, while four guessers watch from the stage and try a frog, a cactus, a zombie and a slime in chat under the word's seven blanks](../screenshots/draw_and_guess.jpg)
+
 An admin makes a preset of it under **From other mods** among the kinds of match, and players join it like any arena. It starts on a small stage with an easel facing the guessers, a blank canvas on it and every dye on its palette. Nobody needs to bring anything.
 
 ## A turn
