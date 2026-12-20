@@ -35,6 +35,9 @@
 	"conflicts": {
 		"xercapaint": "*"
 	},
+	"breaks": {
+		"pvp-dimensions-justfatlard": "<1.17.0"
+	},
 	"suggests": {
 		"block-tip": "*",
 		"pvp-dimensions-justfatlard": "*"
