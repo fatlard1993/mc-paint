@@ -346,6 +346,14 @@ public final class DrawAndGuessPlays implements FabricClientGameTest {
 		@Override public BlockPos at(int east, int y, int south) { return corner.offset(east, y, south); }
 		@Override public int width() { return 32; }
 		@Override public int team(ServerPlayer player) { return -1; }
+		@Override public int teams() { return 0; }
+		@Override public String teamName(int team) { return "Team " + (team + 1); }
+		@Override public BlockPos start(int team) { return center(); }
+		@Override public int secondsLeft() { return -1; }
+		@Override public void title(ServerPlayer player, String title, @Nullable String subtitle) {}
+		@Override public void keep(net.minecraft.world.entity.Entity mob) {}
+		@Override public @Nullable BlockPos placed(String name) { return null; }
+		@Override public void release(String name) {}
 		@Override public CompoundTag data() { return data; }
 		@Override public void tell(String words) { told.add(words); }
 

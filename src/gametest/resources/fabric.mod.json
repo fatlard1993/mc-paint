@@ -11,7 +11,8 @@
 			"justfatlard.mc_paint.gametest.SmokeTest",
 			"justfatlard.mc_paint.gametest.Showcase",
 			"justfatlard.mc_paint.gametest.CreativeTabPlacing",
-			"justfatlard.mc_paint.game.DrawAndGuessPlays"
+			"justfatlard.mc_paint.game.DrawAndGuessPlays",
+			"justfatlard.mc_paint.game.DrawAndGuessInArena"
 		]
 	},
 	"depends": {

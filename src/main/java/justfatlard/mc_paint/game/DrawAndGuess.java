@@ -23,9 +23,6 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
-import net.minecraft.network.protocol.game.ClientboundSetSubtitleTextPacket;
-import net.minecraft.network.protocol.game.ClientboundSetTitleTextPacket;
-import net.minecraft.network.protocol.game.ClientboundSetTitlesAnimationPacket;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
@@ -333,9 +330,7 @@ public final class DrawAndGuess implements ArenaGame {
 		ready(run.level(), easelAt(state.stage));
 		if (last != null && last != painter) toAudience(run, state, last);
 		toPainterSpot(run, state, painter);
-		painter.connection.send(new ClientboundSetTitlesAnimationPacket(5, 50, 10));
-		painter.connection.send(new ClientboundSetTitleTextPacket(Component.literal("Paint: " + state.word)));
-		painter.connection.send(new ClientboundSetSubtitleTextPacket(Component.literal("Right-click the easel with an empty hand")));
+		run.title(painter, "Paint: " + state.word, "Right-click the easel with an empty hand");
 		painter.sendSystemMessage(Component.literal("Your turn to paint. The word is " + state.word
 			+ ". Right-click the easel with an empty hand, and don't write it in letters!"));
 		run.tell(painter.getName().getString() + " is painting. Guess what it is in chat: "
