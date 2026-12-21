@@ -5,6 +5,9 @@
 	],
 	"group": "Building",
 	"versions": {
+		"1.1.1": [
+			"Draw and guess titles its painter through the arena, and is played in a real arena."
+		],
 		"1.1.0": [
 			"Draw and guess, with PvP Dimensions: take turns painting a secret word on an easel while everyone else guesses it in chat. Right and close guesses are kept from the others, and the most points wins."
 		],
