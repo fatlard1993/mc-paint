@@ -18,7 +18,7 @@ Paint by hand: set up an easel, put dye on its palette, stretch a canvas across 
 ## Recipes
 
 - **Easel**: a stick over a wooden slab between two sticks, with two sticks for legs.
-- **Canvas**: five paper in a plus, with a stick in each corner.
+- **Canvas**: five paper in a plus, with a stick in each corner. One is also among the curios a wandering trader may bring, first in his list, for an emerald.
 
 ## Draw and guess
 

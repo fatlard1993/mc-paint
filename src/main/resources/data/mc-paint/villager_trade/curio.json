@@ -1,0 +1,5 @@
+{
+  "wants": { "id": "minecraft:emerald", "count": 1 },
+  "gives": { "id": "mc-paint:canvas" },
+  "max_uses": 2
+}
