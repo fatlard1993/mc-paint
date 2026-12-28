@@ -18,6 +18,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.item.Items;
 
 /**
  * Draw and guess in a real arena, from the preset it ships: the stage put on the arena's own
@@ -64,6 +65,7 @@ public final class DrawAndGuessInArena implements FabricClientGameTest {
 				check(Goals.protectedBlock(arena, foot.above(), player), "the easel can be broken in a real arena");
 				check(player.blockPosition().distManhattan(state.stage) <= 8,
 					"the lone player is not in the audience: at " + player.blockPosition() + ", stage " + state.stage);
+				for (var item : List.of(Items.STONE_SWORD, Items.BOW, Items.LEATHER_CHESTPLATE)) check(!player.getInventory().hasAnyMatching(stack -> stack.is(item)), "players arrive with " + item);
 				String line = Goals.status(arena, player.getUUID());
 				check(line != null && line.startsWith("Waiting for players."), "a lone player's line reads " + line);
 				Arenas.end(s, arena, "the test is done");

@@ -17,6 +17,7 @@
     "structures": false,
     "biome": "minecraft:cherry_grove",
     "weather": "clear",
-    "spawn": "center"
+    "spawn": "center",
+    "entry_kit": []
   }
 }
