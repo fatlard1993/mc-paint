@@ -36,7 +36,7 @@ With [PvP Dimensions](https://github.com/fatlard1993/pvp-dimensions) installed, 
 
 MC Paint runs server-side, with [Fabric API](https://modrinth.com/mod/fabric-api), and [Pandorical](https://github.com/fatlard1993/pandorical) is required: the server will not load this mod without it. Pandorical syncs the easel and items to connecting clients, and draws the canvas size and painting screens. [PvP Dimensions](https://github.com/fatlard1993/pvp-dimensions), where installed, plays Draw and guess.
 
-Clients need Pandorical to put a canvas on an easel, to paint, and to see a canvas standing on an easel, which Pandorical draws; a player without it who tries is told so. Paintings on walls are maps in invisible item frames, which every client already knows how to draw.
+Players need Pandorical on their own game as well: a server running it turns away a Java game without it. Putting a canvas on an easel, painting, and seeing a canvas stand there all go through it. Paintings on walls are maps in invisible item frames, which every client already knows how to draw.
 
 ### Mods that do the same job
 
