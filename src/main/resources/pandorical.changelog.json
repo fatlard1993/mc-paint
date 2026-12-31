@@ -5,6 +5,9 @@
 	],
 	"group": "Building",
 	"versions": {
+		"1.1.3": [
+			"Draw and guess no longer sends you in with a sword, a bow and leather armour."
+		],
 		"1.1.2": [
 			"A wandering trader may bring a blank canvas, first in his list, for an emerald."
 		],
